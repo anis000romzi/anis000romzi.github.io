@@ -35,16 +35,11 @@ description: My work as a backend and full-stack developer, plus my skills, cour
         </p>
 
         <p>
-          The work I'm proudest of so far is on
-          <a href="/projects/#portal-klaim">Portal Klaim</a>, where the insured
-          can track the progress and status of their insurance claims. The
-          tricky part was getting the claims data across multiple databases and
-          services, and making sure the data is accurate and up-to-date. I
-          created endpoints for each service to look up claim status and
-          progress, and then normalized the responses so the frontend could
-          easily display them. The result is a single page where the insured can
-          see all their claims and their status, and the business team can see
-          the same data in their internal dashboard.
+          The work I'm proudest of so far is on Portal Klaim, where the insured
+          can track the progress and status of their insurance claims. I brought
+          the claims data from multiple databases and services together in one
+          place.
+          <a href="/projects/portal-klaim/">Read the Portal Klaim case study →</a>
         </p>
 
         <h4>Other things I've worked on</h4>
@@ -101,40 +96,11 @@ description: My work as a backend and full-stack developer, plus my skills, cour
         </p>
 
         <p>
-          My main project was <a href="/projects/#tixfly">TixFly</a>, a
-          software-as-a-service (SaaS) app for ticketing and event management. I
-          worked mostly on the booking and payment side, which handled up to
-          thousands of requests a day. The hard part was "ticket wars": when a
-          popular event opens sales, lots of people try to buy at the same
-          moment, and without safeguards two of them could both end up buying
-          the last ticket. I used RabbitMQ to queue those purchases so they're
-          processed in order, and also to let the app's services talk to each
-          other. I added Redis caching to keep frequently read data fast.
-        </p>
-
-        <figure class="diagram">
-          <pre
-            role="img"
-            aria-label="Diagram: buyers A, B, and C all click buy at once. Their purchases go into a queue and are processed one by one, so only buyer A gets the last ticket."
-          >
-buyer A ─┐
-buyer B ─┼─► [ queue ] ─► A, then B, then C ─► last ticket → A only
-buyer C ─┘</pre
-          >
-          <figcaption>
-            <small
-              >Everyone clicks "buy" at once; the queue takes them one by
-              one.</small
-            >
-          </figcaption>
-        </figure>
-
-        <p>
-          None of this was rocket science, just well-known patterns, but it was
-          my first time applying them to a real system with real traffic, and it
-          taught me a lot about concurrency. I also worked on the admin
-          dashboard, where event organizers can see reports on ticket sales,
-          revenue, and attendance.
+          My main project was TixFly, a software-as-a-service (SaaS) app for
+          ticketing and event management. I worked mostly on the booking and
+          payment side, including handling "ticket wars", when lots of people try
+          to buy at the same moment.
+          <a href="/projects/tixfly/">Read the TixFly case study →</a>
         </p>
 
         <h4>Other things I've worked on</h4>
@@ -183,50 +149,11 @@ buyer C ─┘</pre
         </p>
 
         <p>
-          My main project was
-          <a href="/projects/#nisa"
-            >NISA (Nusantara Infrastructure Self-Assessment)</a
-          >, an internal web app for Nusantara Infrastructure staff to manage
-          and monitor toll road operations. I worked on the repair and
-          maintenance module, both the web app and the backend APIs for its
-          mobile app. The app replaced a manual process that was done on paper.
-          For example, for toll road repairs, the staff and field engineers used
-          to fill out a paper form and manually ask the lead engineer to approve
-          it. Now they can do it all in the app, and the lead engineer can
-          approve it with a single click.
-        </p>
-
-        <figure class="diagram">
-          <pre
-            role="img"
-            aria-label="Diagram: Before, the repair process was done manually on paper. After, the repair process is done in the app, with a single click for approval."
-          >
-Before:
-👷 "I need to repair this pavement!!"
- │
- ├─► write a paper form
- ├─► ask the lead engineer to approve
- └─► wait for approval...        What a hassle! 😩
-
-After:
-👷‍♂️ "Oh, there's a hole in the road!!"
- │
- ├─► request a repair in the app/web
- ├─► lead engineer approves in one click
- └─► repair is ready to go!      So much easier! 😎</pre
-          >
-          <figcaption>
-            <small>
-              The repair process before and after the NISA app. The app replaces
-              a manual process that was done on paper.
-            </small>
-          </figcaption>
-        </figure>
-
-        <p>
-          The app also has dashboards and reports for management to see the
-          status of toll road operations, like CCTV monitoring, traffic data,
-          and maintenance reports.
+          My main project was NISA (Nusantara Infrastructure Self-Assessment), an
+          internal web app for staff to manage and monitor toll road operations.
+          I worked on the repair and maintenance module, which replaced a manual
+          process that was done on paper.
+          <a href="/projects/nisa/">Read the NISA case study →</a>
         </p>
 
         <p>

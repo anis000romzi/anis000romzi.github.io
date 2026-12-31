@@ -397,6 +397,25 @@ main:has(> .hero) {
 }
 /* PROJECT PAGE */
 
+/* CASE STUDY PAGE */
+.case-study {
+  padding: 20px;
+}
+
+.case-study h1 {
+  margin-bottom: 0.25em;
+  line-height: 1.2;
+}
+
+.case-study h2 {
+  font-size: 1.17em;
+}
+
+.case-study .project-meta {
+  margin: 0.25em 0;
+}
+/* CASE STUDY PAGE */
+
 /* BLOGS PAGE */
 .blogs {
   display: flex;

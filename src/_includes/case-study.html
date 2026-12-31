@@ -1,0 +1,34 @@
+---
+# This layout itself sits inside base.html, the same way post.html does
+layout: base.html
+---
+{#
+  CASE STUDY LAYOUT: used by every page in src/projects/.
+  Front matter it reads: title, company, role, startYear, endYear (optional),
+  tech (a list), liveUrl (optional).
+#}
+<article class="case-study">
+  <p><a href="/projects/"><span aria-hidden="true">←</span> All projects</a></p>
+
+  <header>
+    <h1>{{ title }}</h1>
+    <p class="project-meta">
+      {{ company }} · {{ role }} · <time datetime="{{ startYear }}">{{ startYear }}</time>{% if endYear %}–<time datetime="{{ endYear }}">{{ endYear }}</time>{% endif %}
+    </p>
+    <div class="project-footer">
+      <div class="tech">
+        Built using:
+        <ul class="tags">
+          {% for item in tech %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% if liveUrl %}
+      <a href="{{ liveUrl }}" rel="noopener noreferrer" target="_blank">Live site</a>
+      {% endif %}
+    </div>
+  </header>
+
+  {{ content | safe }}
+</article>
