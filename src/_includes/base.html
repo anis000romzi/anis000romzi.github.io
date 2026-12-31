@@ -83,8 +83,11 @@
       <p>Thanks for coming by ^^</p>
       <p class="copyright">
         <img src="/resources/favicon-32.png" alt="" width="20" height="20" />
-        <small>Copyright © 2026 Anis Romzi</small>
+        <small>Copyright © <span id="copyright-year">2026</span> Anis Romzi</small>
       </p>
+      <script>
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+      </script>
     </footer>
     {% endif %}
   </body>
